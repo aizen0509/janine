@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Language Evolution Timeline (Modern Redesign)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Colors & Styling for Eras */
+        :root {
+            /* Era I: Foundation */
+            --color-era1-primary: #a78bfa; /* Violet 400 */
+            --color-era1-bg: #4c1d95; /* Violet 800 */
+            /* Era II: OOP & Web Birth */
+            --color-era2-primary: #34d399; /* Emerald 400 */
+            --color-era2-bg: #065f46; /* Emerald 800 */
+            /* Era III: Modern Concurrency & Mobile */
+            --color-era3-primary: #fcd34d; /* Amber 300 */
+            --color-era3-bg: #92400e; /* Amber 800 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark background for contrast */
+            color: #f3f4f6;
+            line-height: 1.6;
+        }
+
+        .header-section {
+            background: linear-gradient(135deg, #1f2937, #0f172a);
+            border-bottom: 5px solid #4f46e5;
+        }
+
+        .era-divider {
+            position: relative;
+            margin: 4rem 0;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        .era-divider::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 1;
+        }
+        .era-title {
+            display: inline-block;
+            background-color: #1f2937;
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+            z-index: 2;
+            position: relative;
+        }
+
+        .language-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .language-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -8px rgba(0, 0, 0, 0.7);
+        }
+
+        .icon-badge {
+            width: 4rem;
+            height: 4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+        }
+        
+        /* Specific Era Styles for Card Headers */
+        .era-1-header { background-color: var(--color-era1-bg); color: var(--color-era1-primary); border-bottom: 4px solid var(--color-era1-primary); }
+        .era-2-header { background-color: var(--color-era2-bg); color: var(--color-era2-primary); border-bottom: 4px solid var(--color-era2-primary); }
+        .era-3-header { background-color: var(--color-era3-bg); color: var(--color-era3-primary); border-bottom: 4px solid var(--color-era3-primary); }
+
+        /* Responsive Grid for Cards */
+        .card-grid {
+            display: grid;
+            gap: 2rem;
+            grid-template-columns: repeat(1, 1fr);
+        }
+        @media (min-width: 768px) {
+            .card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (min-width: 1024px) {
+            .card-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-section p-8 md:p-16 text-center text-white shadow-2xl">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-3 tracking-tighter">
+            <span class="text-indigo-400">Evolution</span> of Programming Languages
+        </h1>
+        <p class="text-gray-300 text-lg md:text-xl font-light max-w-4xl mx-auto">
+            A creative visualization tracing the core concepts and paradigm shifts that shaped software development from the 1950s to the modern era.
+        </p>
+    </div>
+
+    <div class="timeline-container mx-auto max-w-7xl px-4 py-12" id="timeline">
+        <!-- ERA I: FOUNDATION & SYSTEMS (1950s - 1970s) -->
+        <div class="era-divider">
+            <h2 class="era-title text-violet-400 border border-violet-400">Era I: Foundation & Systems (1950s - 1970s)</h2>
+        </div>
+        <div class="card-grid" data-era="1">
+            <!-- Cards will be populated by JS -->
+        </div>
+
+        <!-- ERA II: OOP & WEB BIRTH (1980s - 1990s) -->
+        <div class="era-divider">
+            <h2 class="era-title text-emerald-400 border border-emerald-400">Era II: OOP & Web Birth (1980s - 1990s)</h2>
+        </div>
+        <div class="card-grid" data-era="2">
+            <!-- Cards will be populated by JS -->
+        </div>
+
+        <!-- ERA III: MODERN CONCURRENCY & MOBILE (2000s - Present) -->
+        <div class="era-divider">
+            <h2 class="era-title text-amber-300 border border-amber-300">Era III: Modern Concurrency & Mobile (2000s - Present)</h2>
+        </div>
+        <div class="card-grid" data-era="3">
+            <!-- Cards will be populated by JS -->
+        </div>
+    </div>
+
+    <div class="flex justify-center p-8 md:p-12">
+        <div class="reflection-box w-full md:w-2/3 bg-gray-800 p-6 rounded-xl border-t-4 border-indigo-500 shadow-2xl">
+            <h3 class="text-2xl font-bold mb-3 text-indigo-400">A Personal Reflection</h3>
+            <p class="text-gray-300 text-sm leading-relaxed">
+                The programming language I liked the most in this timeline is <span class="font-semibold text-indigo-400">Python</span> because of its incredible readability and versatility. I think this language is important because it democratized coding, allowing people from non-CS backgrounds (like data scientists or researchers) to use powerful computational tools without needing to master system-level complexities. Its large ecosystem of libraries makes it the go-to choice for current and future trends like AI and machine learning. Seeing languages evolve from the low-level intensity of Assembly to the high-level elegance of Python shows a clear trend toward abstracting away hardware details to focus purely on problem-solving. This continuous abstraction is what drives innovation in software.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const languages = [
+            {
+                year: 1951,
+                name: "Assembly Language",
+                purpose: "Direct low-level control of computer hardware; systems programming where performance is critical.",
+                features: ["Mnemonic codes (ADD, MOV)", "Architecture-specific", "Directly maps to machine code (2GL)"],
+                era: 1, color: 'var(--color-era1-primary)', icon: '⚙️'
+            },
+            {
+                year: 1957,
+                name: "FORTRAN",
+                purpose: "High-performance scientific, numerical, and engineering computation.",
+                features: ["First widely used high-level language (3GL)", "Optimizing compiler", "Excellent performance with arrays"],
+                era: 1, color: 'var(--color-era1-primary)', icon: '🧮'
+            },
+            {
+                year: 1958,
+                name: "LISP",
+                purpose: "Artificial Intelligence research, symbolic computation, and metaprogramming.",
+                features: ["Functional programming paradigm", "Parentheses-heavy S-expressions", "Code-is-data concept", "Garbage collection"],
+                era: 1, color: 'var(--color-era1-primary)', icon: '🧠'
+            },
+            {
+                year: 1959,
+                name: "COBOL",
+                purpose: "Business, finance, and administrative data processing on mainframes.",
+                features: ["English-like syntax (very verbose)", "Designed for file/record processing", "Still running many legacy systems"],
+                era: 1, color: 'var(--color-era1-primary)', icon: '🏦'
+            },
+            {
+                year: 1972,
+                name: "C",
+                purpose: "System programming (operating systems, compilers, drivers) and general applications.",
+                features: ["Portable Assembly (low-level access with high-level structure)", "Pointers for memory access", "Foundation of many modern languages"],
+                era: 1, color: 'var(--color-era1-primary)', icon: '🛠️'
+            },
+            {
+                year: 1983,
+                name: "C++",
+                purpose: "High-performance systems, game development, embedded software, and large-scale applications.",
+                features: ["Object-Oriented Programming (OOP) extension of C", "Classes, inheritance, polymorphism", "Manual memory management (RAII)"],
+                era: 2, color: 'var(--color-era2-primary)', icon: '🚀'
+            },
+            {
+                year: 1991,
+                name: "Python",
+                purpose: "General-purpose, web development, data science, machine learning, and scripting.",
+                features: ["Highly readable syntax (whitespace significant)", "Large standard library", "Dynamic typing", "Interpreted"],
+                era: 2, color: 'var(--color-era2-primary)', icon: '🐍'
+            },
+            {
+                year: 1995,
+                name: "Java",
+                purpose: "Enterprise applications, Android mobile development, and large, scalable systems.",
+                features: ["'Write once, run anywhere' (JVM)", "Strictly OOP", "Strong static typing", "Automatic garbage collection"],
+                era: 2, color: 'var(--color-era2-primary)', icon: '☕'
+            },
+            {
+                year: 1995,
+                name: "PHP",
+                purpose: "Server-side web development (building dynamic websites and web apps).",
+                features: ["Embedded directly into HTML", "C-like syntax", "Powers popular CMS like WordPress and Drupal"],
+                era: 2, color: 'var(--color-era2-primary)', icon: '🐘'
+            },
+            {
+                year: 1995,
+                name: "JavaScript",
+                purpose: "Client-side web interactivity, modern full-stack development (Node.js).",
+                features: ["Runs natively in browsers", "Dynamic and interpreted", "Asynchronous capabilities", "Prototypal inheritance"],
+                era: 2, color: 'var(--color-era2-primary)', icon: '⚡'
+            },
+            {
+                year: 2000,
+                name: "C#",
+                purpose: "Windows desktop and enterprise development, web applications (.NET), and game development (Unity).",
+                features: ["Modern OOP language by Microsoft", "Garbage collected", "Type safe", "Integrated with the .NET Framework"],
+                era: 3, color: 'var(--color-era3-primary)', icon: '💻'
+            },
+            {
+                year: 2009,
+                name: "Go (Golang)",
+                purpose: "Building simple, reliable, and efficient cloud software, APIs, and microservices.",
+                features: ["Concurrency built-in (Goroutines & Channels)", "Fast compilation", "Static typing", "Minimalist syntax"],
+                era: 3, color: 'var(--color-era3-primary)', icon: '🌐'
+            },
+            {
+                year: 2014,
+                name: "Swift",
+                purpose: "Developing safe, fast applications for Apple's ecosystem (iOS, macOS, watchOS).",
+                features: ["Focus on safety (eliminates entire classes of unsafe code)", "Modern, expressive syntax", "Interoperates with Objective-C"],
+                era: 3, color: 'var(--color-era3-primary)', icon: '📱'
+            }
+        ];
+
+        const renderTimeline = () => {
+            const timelineEl = document.getElementById('timeline');
+
+            // Clear existing content
+            timelineEl.innerHTML = '';
+
+            // Group languages by Era
+            const eras = {
+                1: [],
+                2: [],
+                3: []
+            };
+            languages.forEach(lang => {
+                eras[lang.era].push(lang);
+            });
+
+            // Iterate and render each era block
+            for (let eraNum = 1; eraNum <= 3; eraNum++) {
+                const eraLanguages = eras[eraNum];
+                if (eraLanguages.length === 0) continue;
+
+                // Create Era Divider Element
+                const dividerHtml = `
+                    <div class="era-divider">
+                        <h2 class="era-title text-white border-2" style="border-color: var(--color-era${eraNum}-primary); background-color: #111827;">
+                            Era ${eraNum}: ${eraNum === 1 ? 'Foundation & Systems (1950s - 1970s)' : eraNum === 2 ? 'OOP & Web Birth (1980s - 1990s)' : 'Modern Concurrency & Mobile (2000s - 2025)'}
+                        </h2>
+                    </div>
+                `;
+                timelineEl.insertAdjacentHTML('beforeend', dividerHtml);
+
+                // Create Card Grid Element
+                const cardGrid = document.createElement('div');
+                cardGrid.className = 'card-grid mb-12';
+
+                eraLanguages.forEach(lang => {
+                    const cardHtml = `
+                        <div class="language-card bg-gray-900 rounded-xl overflow-hidden">
+                            <!-- Card Header (Color Coded by Era) -->
+                            <div class="p-4 flex items-center justify-between era-${eraNum}-header">
+                                <div class="flex items-center space-x-4">
+                                    <div class="icon-badge" style="background: rgba(255, 255, 255, 0.1); color: ${lang.color};">
+                                        ${lang.icon}
+                                    </div>
+                                    <div>
+                                        <h4 class="text-2xl font-black">${lang.name}</h4>
+                                        <p class="text-sm font-semibold opacity-80">${lang.year}</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card Body -->
+                            <div class="p-5">
+                                <h5 class="text-sm font-bold uppercase tracking-wider mb-2" style="color: ${lang.color};">Primary Focus:</h5>
+                                <p class="text-sm text-gray-300 mb-4">${lang.purpose}</p>
+
+                                <h5 class="text-sm font-bold uppercase tracking-wider mb-2" style="color: ${lang.color};">Key Features:</h5>
+                                <ul class="list-none text-sm text-gray-400 space-y-1">
+                                    ${lang.features.map(f => `<li class="flex items-start">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 flex-shrink-0" style="color: ${lang.color};" viewBox="0 0 20 20" fill="currentColor">
+                                          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                        </svg>
+                                        <span>${f}</span>
+                                    </li>`).join('')}
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                    cardGrid.insertAdjacentHTML('beforeend', cardHtml);
+                });
+
+                timelineEl.appendChild(cardGrid);
+            }
+        };
+
+        window.onload = renderTimeline;
+    </script>
+
+</body>
+</html>
